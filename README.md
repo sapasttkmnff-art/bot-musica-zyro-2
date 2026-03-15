@@ -1,1 +1,1 @@
-# bot-musica-zyro-2
+# bot-musica-discord-zyro
